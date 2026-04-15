@@ -2,12 +2,12 @@ apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
   name: my-argo-application
-  namespace: argocd
+  namespace: acd1
 spec:
   project: default
 
   source:
-    repoURL: 'https://gitlab.com/nanuchi/argocd-app-config.git'
+    repoURL: 'https://github.com/Ayush2411/argo_cd_practice.git'
     targetRevision: HEAD
     path: dev
   destination:
